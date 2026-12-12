@@ -13,5 +13,5 @@ sealed class UnsupportedDeviceProbe : IDeviceProbe
     static DeviceInfoPlusException CreateNotSupported() =>
         new(
             DeviceInfoPlusError.NotSupported,
-            "DeviceInfoPlus is supported on Android and iOS. The net10.0 reference assembly is for tests; inject IDeviceProbe.");
+            "DeviceInfoPlus is supported on Android and iOS. The net11.0 reference assembly is for tests; inject IDeviceProbe.");
 }

@@ -8,7 +8,7 @@ public interface IDeviceInfoPlus
 {
     /// <summary>
     /// Always <c>true</c> on Android and iOS. <c>false</c> on the
-    /// <c>net10.0</c> reference assembly unless a probe is injected.
+    /// <c>net11.0</c> reference assembly unless a probe is injected.
     /// </summary>
     bool IsSupported { get; }
 

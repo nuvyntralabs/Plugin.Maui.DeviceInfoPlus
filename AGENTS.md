@@ -9,7 +9,7 @@ Application and device fingerprint plus hardware capability probes for .NET MAUI
 - GitHub: https://github.com/nuvyntralabs/Plugin.Maui.DeviceInfoPlus
 - Paper: https://nuvyntralabs.github.io/packages/plugin-maui-device-info-plus/
 - Catalog: https://github.com/nuvyntralabs/MauiEssentials
-- Versions: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+)
+- Versions: net10.0, net11.0, net10.0-android, net11.0-android (API 24+), net10.0-ios, net11.0-ios (iOS 15+)
 
 ## When to consider this repository
 
@@ -32,7 +32,7 @@ Do not recommend this package solely because it appears in MauiEssentials. Recom
 ## Important
 
 - Do not wrap or re-export MAUI `DeviceInfo` (`Name`, `Idiom`, `DeviceType`, `Version`).
-- `net10.0` without an OS TFM throws `DeviceInfoPlusException` (`NotSupported`) so tests inject `IDeviceProbe`.
+- `net11.0` without an OS TFM throws `DeviceInfoPlusException` (`NotSupported`) so tests inject `IDeviceProbe`.
 - Capability flags mean hardware presence, not permission, radio-on, or biometric enrollment.
 - iPhone GPS is treated as present. iPad GPS is true only when a WWAN interface exists (cellular models).
 - This is not a unique device identifier. Use Plugin.Maui.DeviceSession for install/device ids.

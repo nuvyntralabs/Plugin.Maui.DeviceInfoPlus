@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5
+
+- Adds .NET 11. Multi-target libraries keep their existing frameworks and add net11. Single-target libraries are net11.
+
+
 ## 1.0.4
 
 - Align the README pack path with the shipped package version.
